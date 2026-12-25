@@ -1,3 +1,5 @@
+# Template unit to select a config based on the device tree compatible string
+
 [Unit]
 Description=q6voice call audio routing
 Requires=dbus.service
