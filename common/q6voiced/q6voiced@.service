@@ -1,3 +1,5 @@
+# Template unit to select a config based on the device tree compatible string
+
 [Unit]
 Description=q6voice call audio routing
 Requires=dbus.service
@@ -5,12 +7,17 @@ ConditionPathExists=/etc/q6voiced/%I.conf
 ConditionFirmware=device-tree-compatible(%I)
 
 [Service]
+# Work around an alsa bug where it expects to be able to access the user's
+# home directory, which doesn't exist with DynamicUser. Setting the path to
+# root is safe because DynamicUser implicitly sets ProtectSystem=strict, which
+# disables write access to the filesystem for the process.
+Environment=HOME=/
 EnvironmentFile=/etc/q6voiced/%I.conf
 ExecStart=/usr/bin/q6voiced hw:${q6voice_card},${q6voice_device}
 KillMode=process
 Restart=always
 RestartSec=1
-User=nobody
+DynamicUser=yes
 Group=audio
 
 [Install]
