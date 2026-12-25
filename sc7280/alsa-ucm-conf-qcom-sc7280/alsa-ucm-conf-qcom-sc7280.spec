@@ -1,8 +1,8 @@
-%global commit f051a09ade09b918c63e1fcf06663a022470b24a
+%global commit  a6a394a34767f113905af6d0626fb54ab9b5c5fb
 %global soc     sc7280
 Name:           alsa-ucm-conf-qcom-%{soc}
 Version:        1
-Release:        3%{?dist}
+Release:        4%{?dist}
 Summary:        ALSA UCM configuration for %{soc} devices
 License:        BSD-3-Clause
 URL:            https://github.com/sc7280-mainline/alsa-ucm-conf
