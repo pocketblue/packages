@@ -1,13 +1,13 @@
 Name:           mobile-config-firefox
 Version:        4.6.0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Mobile and privacy friendly configuration for current standard and extended support releases of Firefox
 
 License:        Mozilla Public License Version 2.0
-URL:            https://gitlab.postmarketos.org/postmarketOS/mobile-config-firefox
-Source0:         %{url}/-/archive/v%{version}/%{name}-%{version}.tar.gz
+URL:            https://gitlab.nura.eco/nura/mobile-config-firefox
+Source0:        %{url}/-/archive/v%{version}/%{name}-%{version}.tar.gz
 
-Source1:         mobile-config-autoconfig.patch
+Source1:        mobile-config-autoconfig.patch
 
 BuildRequires:  make
 
