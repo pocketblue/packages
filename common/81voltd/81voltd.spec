@@ -1,10 +1,10 @@
 Name:           81voltd
 Version:        1.2.0
-Release:        1
+Release:        2
 Summary:        Simple implementation of the IMS Data service on QMI/QRTR
 
 License:        GPL-2.0-or-later
-URL:            https://gitlab.postmarketos.org/modem/%{name}
+URL:            https://gitlab.nura.eco/modem/81voltd
 Source:         %{url}/-/archive/v%{version}/%{name}-v%{version}.tar.gz
 
 BuildRequires:  gcc
