@@ -1,8 +1,8 @@
 Name:           msm-modem-uim-selection
 Version:        1
-Release:        1
+Release:        2
 Summary:        MSM Modem UIM Slot Selection
-URL:            https://postmarketos.org/
+URL:            https://nura.eco/
 Source0:        %{name}
 Source1:        %{name}.service
 

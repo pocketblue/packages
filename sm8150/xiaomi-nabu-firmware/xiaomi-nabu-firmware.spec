@@ -1,8 +1,8 @@
 Name:           xiaomi-nabu-firmware
 Version:        1
-Release:        4%{?dist}
+Release:        5%{?dist}
 Summary:        Firmware for xiaomi-nabu
-URL:            https://gitlab.postmarketos.org/panpanpanpan/nabu-firmware
+URL:            https://gitlab.nura.eco/panpanpanpan/nabu-firmware
 Source0:        %{url}/-/archive/%{version}/nabu-firmware-%{version}.tar.gz
 Source1:        50-firmware.conf
 BuildArch:      noarch

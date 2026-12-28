@@ -1,5 +1,5 @@
 #!/bin/sh
-# taken from postmarketOS
+# taken from Nura
 set -eu
 
 SIM_WAIT_TIME="${SIM_WAIT_TIME:-4}"

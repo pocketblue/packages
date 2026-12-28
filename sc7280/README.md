@@ -4,7 +4,7 @@ Support for devices based on the Qualcomm SC7280 (Snapdragon 7c Gen 3) and
 QCM6490 SoCs, such as the Nothing Phone (1) (nothing-spacewar) and the
 Fairphone 5.
 
-These rpm specs are based on postmarketOS packages.
+These rpm specs are based on Nura packages.
 
 Special thanks to @JIaxyga
 
@@ -13,7 +13,7 @@ sc7280-mainline kernel tree and is not spec'ed in this repository.
 
 ### links
 
-- https://wiki.postmarketos.org/wiki/Nothing_Phone_1_(nothing-spacewar)
-- https://wiki.postmarketos.org/wiki/Fairphone_5_(fairphone-fp5)
+- https://wiki.nura.eco/wiki/Nothing_Phone_1_(nothing-spacewar)
+- https://wiki.nura.eco/wiki/Fairphone_5_(fairphone-fp5)
 - https://github.com/sc7280-mainline/alsa-ucm-conf
 - https://github.com/sc7280-mainline/linux
