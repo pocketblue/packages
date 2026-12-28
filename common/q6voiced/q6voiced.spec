@@ -1,14 +1,13 @@
 Name:           q6voiced
-Version:        0.2.0
-Release:        2
+Version:        0.3.1
+Release:        1
 Summary:        A userspace daemon for the QDSP6 voice call audio driver
 
 License:        MIT
-URL:            https://gitlab.postmarketos.org/postmarketOS/q6voiced
+URL:            https://gitlab.nura.eco/nura/q6voiced
 Source0:        %{url}/-/archive/%{version}/%{name}-%{version}.tar.gz
 
-Source1:        %{name}.service
-Source2:        %{name}@.service
+Source1:        %{name}@.service
 
 BuildRequires:  gcc
 BuildRequires:  meson
@@ -26,13 +25,12 @@ A userspace daemon for the QDSP6 voice call audio driver
 %autosetup -n %{name}-%{version}
 
 %build
-%meson
+%meson -Dsystemd=enabled -Dopenrc=disabled
 %meson_build
 
 %install
 %meson_install
 install -Dm644 %{SOURCE1} -t %{buildroot}%{_unitdir}/
-install -Dm644 %{SOURCE2} -t %{buildroot}%{_unitdir}/
 
 %post
 %systemd_post %{name}.service %{name}@.service
